@@ -1,6 +1,6 @@
 # 🐍 Python Job Listing Scraper
 
-A powerful and efficient web scraper designed to extract job listings and save them for data analysis. It automatically captures the page source and structures the extracted job information into a clean CSV format. It will extract data from this web page: https://github.com/nmr-codes/PyJobListingScraper
+A powerful and efficient web scraper designed to extract job listings and save them for data analysis. It automatically captures the page source and structures the extracted job information into a clean CSV format. It will extract data from this web page: https://roadmap.sh/projects/job-listings-scraper
 
 ---
 
